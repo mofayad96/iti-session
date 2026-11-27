@@ -30,7 +30,7 @@ jobs:
           username: ${{ secrets.DOCKER_USERNAME }}
           password: ${{ secrets.DOCKER_PASSWORD }}
 
-    - name: Build and push dlp-web
+    - name: Build and push image
       uses: docker/build-push-action@v6
       with:
           context: .
