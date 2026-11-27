@@ -34,7 +34,8 @@ jobs:
       uses: docker/build-push-action@v6
       with:
           context: .
+          push: 1
           file: ./Dockerfile
           tags: deaddeal96/iti-demo:latest
           
-          
+
