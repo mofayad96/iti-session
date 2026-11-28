@@ -1,0 +1,41 @@
+# Terraform state files (contain sensitive data — NEVER commit)
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Terraform state lock file (auto-generated on apply)
+.terraform.lock.hcl
+
+# Terraform working directory (downloaded providers/modules)
+.terraform/
+.terraform.tfstate.lock.info
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Variable files that may contain secrets
+*.tfvars
+*.tfvars.json
+!example.tfvars
+!*.auto.tfvars
+
+# Override files (local developer tweaks)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI config file (may contain credentials)
+.terraformrc
+terraform.rc
+
+# Plan output (contains full resource data, often secrets)
+*.tfplan
+plan.out
+
+# Local env / secrets
+.env
+.env.*
+*.pem
+*.key
