@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: iti-project
+  labels:
+    app: iti
+
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: iti
+  template:
+    metadata:
+      labels:
+        app: iti
+    spec:
+      containers:
+        - name: iti-demo
+          image: deaddeal96/iti-demo:latest
+          ports:
+           -  containerPort: 9090
+          env:
+           - name: PORT
+             value: "9090"
