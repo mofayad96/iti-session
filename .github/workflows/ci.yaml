@@ -33,6 +33,7 @@ jobs:
 
   IIT_CD:
       runs-on: ubuntu-latest
+      needs: iti-CI
       steps:
         - name: Setup SSH
           uses: webfactory/ssh-agent@v0.9.0
