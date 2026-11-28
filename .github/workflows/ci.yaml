@@ -56,8 +56,9 @@ jobs:
               ubuntu@ec2-51-20-18-238.eu-north-1.compute.amazonaws.com \
               "
               
-
-                
                   docker pull deaddeal96/iti-demo:latest
-                  docker restart my-app
+                  docker container stop my-app
+                  docker container rm my-app
+                  sleep 5
+                  docker container run --name my-app -d -p 8080:8080 deaddeal96/iti-demo:latest
               "
