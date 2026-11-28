@@ -41,7 +41,7 @@ jobs:
 
   IIT_CD:
       runs-on: ubuntu-latest
-      needs: Dlpeco-CI
+      needs: iti-CI
       if: github.event_name == 'push'
 
       steps:
